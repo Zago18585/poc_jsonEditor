@@ -1,0 +1,261 @@
+{
+    "Code": "ZDev_Web_CustomerList",
+    "Title": "Dev Web Customer List",
+    "FormType": "List",
+    "IsAppBarVisible": true,
+    "Comments": "Grid, SimpleList 2",
+    "ListKind": "Grid",
+    "OnlineCall": {
+        "input": {
+            "OrgID": "#OrgID#",
+            "theWebSpUniqueOrderID": "#WebSpUniqueOrderID#"
+        },
+        "platformObjectMappingGID": "51a58d13-267c-4201-bfb3-2e24e543ec32"
+    },
+    "OnLoadVariables": [],
+    "IsClicable": true,
+    "LineHeight": 10,
+    "LineElevation": 4,
+    "LoadingQuery": "  select  PersonGID, PersonName, PersonCode, TaxNumber, Address1, PersonPhone, PersonEmail, City, PostalCode, 1 as IsClickable, case when #SelectCustomer# = 0 then 'OrderAdd'  else 'Customer' end  as NextFormJson,Industry  from  EntityBusiness_CustomerList  where  1=1 ",
+    "LineKey": "PersonGID",
+    "LineRatio1": 7,
+    "LineRatio2": 5,
+    "LineRatio3": 5,
+    "LineRatio4": 5,
+    "GridHeaderHeight": 56,
+    "GridHeaderFontSize": 16,
+    "GridLineHeight": 49,
+    "HasGridSeq": true,
+    "AttributesContent": [
+        {
+            "AttributeNo": 1,
+            "AttributeName": "Attribute1",
+            "ColumnName": "PersonName",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Name",
+            "FontSize": 16,
+            "IsBold": true,
+            "IsItalic": false,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 300,
+            "GridRowFontSize": 14,
+            "GridOverflow": true
+        },
+        {
+            "AttributeNo": 2,
+            "AttributeName": "Attribute2",
+            "ColumnName": "TaxNumber",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Tax Number",
+            "FontSize": 16,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 200,
+            "GridRowFontSize": 14,
+            "GridOverflow": true
+        },
+        {
+            "AttributeNo": 3,
+            "AttributeName": "Attribute3",
+            "ColumnName": "Address1",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Address",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": true,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 200,
+            "GridRowFontSize": 14,
+            "GridOverflow": true
+        },
+        {
+            "AttributeNo": 4,
+            "AttributeName": "Attribute4",
+            "ColumnName": "PersonCode",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Code",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 200,
+            "GridRowFontSize": 14,
+            "GridOverflow": true
+        },
+        {
+            "AttributeNo": 5,
+            "AttributeName": "AttributeExt1",
+            "ColumnName": "Industry",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Industry",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 200,
+            "GridRowFontSize": 14,
+            "GridOverflow": true
+        },
+        {
+            "AttributeNo": 6,
+            "AttributeName": "AttributeExt2",
+            "ColumnName": "City",
+            "AttributeType": "PersonType",
+            "SuffixColumn": "",
+            "Label": "City",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": ""
+        },
+        {
+            "AttributeNo": 7,
+            "AttributeName": "AttributeExt3",
+            "ColumnName": "PersonPhone",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Phone",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": ""
+        },
+        {
+            "AttributeNo": 8,
+            "AttributeName": "AttributeExt4",
+            "ColumnName": "PersonEmail",
+            "AttributeType": "String",
+            "SuffixColumn": "",
+            "Label": "Email",
+            "FontSize": 14,
+            "IsBold": false,
+            "IsItalic": false,
+            "ColorByColumn": "",
+            "GridMaximumWidth": 200,
+            "GridRowFontSize": 14,
+            "GridOverflow": false
+        }
+    ],
+    "ClickBehavior": {
+        "NextFormSection": {
+            "ClickLineCriteriaColumn": "NextFormJson",
+            "ClickLineCriteriaIsClickable": "IsClickable",
+            "ClickLine": [
+                {
+                    "ClickLinePreGoToJson": "",
+                    "ClickLineGoToJson": "ZDev_Web_CustomerDashboard",
+                    "ClickLineGoDoubleBack": false,
+                    "ClickLineNextFormIsNewEntity": false,
+                    "ClickLineRefreshFormOnReturn": false,
+                    "ClickLineBackButtonEnabled": true,
+                    "ClickLineIsPopup": false,
+                    "ClickLineCriteriaColumnValue": "Customer",
+                    "Comments": "",
+                    "ClickLineNextFormVariables": [
+                        {
+                            "VariableName": "dev1",
+                            "VariableSource": "Static",
+                            "DefaultVariableValue": "",
+                            "Query": "",
+                            "VariableValue": "s1",
+                            "VariableType": "String",
+                            "ExecutionOrder": 11,
+                            "Comments": ""
+                        },
+                        {
+                            "VariableName": "dev2",
+                            "VariableSource": "Static",
+                            "DefaultVariableValue": "",
+                            "Query": "",
+                            "VariableValue": "s2",
+                            "VariableType": "String",
+                            "ExecutionOrder": 20,
+                            "Comments": ""
+                        },
+                        {
+                            "VariableName": "dev1",
+                            "VariableSource": "Static",
+                            "DefaultVariableValue": "",
+                            "Query": "",
+                            "VariableValue": "s11",
+                            "VariableType": "String",
+                            "ExecutionOrder": 30,
+                            "Comments": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "Button": [
+        {
+            "Enabled": "true",
+            "ButtonImage": "Add",
+            "ButtonName": "New",
+            "ButtonPreGoToJson": "",
+            "ButtonGoToJson": "ZDev_Web_CustomerEntityForm",
+            "ButtonNextFormIsNewEntity": true,
+            "ButtonBackButtonEnabled": false,
+            "ButtonRefreshFormOnReturn": true,
+            "ButtonQuestion": "",
+            "ButtonIsPopup": false,
+            "Comments": "",
+            "ButtonNextFormVariables": []
+        }
+    ],
+    "Filter": [
+        {
+            "UniqueColumnCode": "PersonName_LikeTextLike",
+            "FilterLabel": "*Name*",
+            "ColumnName": "PersonName",
+            "FilterType": "String",
+            "TextSearchWay": "LikeTextLike",
+            "ListQuery": "",
+            "PreSelectedValue": "",
+            "MandatoryListQuery": false,
+            "Comments": ""
+        },
+        {
+            "UniqueColumnCode": "PersonName_TextLike",
+            "FilterLabel": "Tax Number*",
+            "ColumnName": "TaxNumber",
+            "FilterType": "String",
+            "TextSearchWay": "TextLike",
+            "ListQuery": "",
+            "PreSelectedValue": "",
+            "MandatoryListQuery": false,
+            "Comments": ""
+        },
+        {
+            "UniqueColumnCode": "Industry",
+            "FilterLabel": "Industry",
+            "ColumnName": "Industry",
+            "FilterType": "List",
+            "TextSearchWay": "",
+            "ListQuery": "SELECT li.code as Code, li.Description as Description FROM PlatformLoV l  inner join PlatformLoVLines li on l.GID=li.LoVGID and l.OrgID=li.OrgID  where l.code='customer_Industry' ",
+            "PreSelectedValue": "",
+            "MandatoryListQuery": false,
+            "Comments": ""
+        }
+    ],
+    "OrderLoadingQuery": [
+        {
+            "OrderLabel": "Name, Tax Number",
+            "ColumnNames": "PersonName, TaxNumber asc",
+            "WebSpUniqueOrderID": 1,
+            "Comments": ""
+        },
+        {
+            "OrderLabel": "Tax Number, Name",
+            "ColumnNames": "TaxNumber, PersonName",
+            "WebSpUniqueOrderID": 2,
+            "Comments": ""
+        }
+    ]
+}

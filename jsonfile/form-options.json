@@ -1,0 +1,22 @@
+{
+  "FormType": [
+    { "value": "List", "label": "List" },
+    { "value": "Form", "label": "Form" },
+    { "value": "Dashboard", "label": "Dashboard" },
+    { "value": "Popup", "label": "Popup" },
+    { "value": "Wizard", "label": "Wizard" }
+  ],
+  "ListKind": [
+    { "value": "Grid", "label": "Grid" },
+    { "value": "SimpleList", "label": "Simple List" },
+    { "value": "CardList", "label": "Card List" },
+    { "value": "Timeline", "label": "Timeline" }
+  ],
+  "FilterType": [
+    { "value": "String", "label": "String" },
+    { "value": "List", "label": "List" },
+    { "value": "Date", "label": "Date" },
+    { "value": "Number", "label": "Number" },
+    { "value": "Boolean", "label": "Boolean" }
+  ]
+}
